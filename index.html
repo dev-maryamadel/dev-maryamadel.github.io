@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080b1b">
+  <meta name="description" content="مريم عادل حويسان — مطورة ويب ومعيدة جامعية. استكشف المشاريع والخبرات والسيرة الذاتية.">
+  <title>مريم عادل — مطورة ويب</title>
+  <script>
+    if ((!location.hash || location.hash === '#home') && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      document.documentElement.classList.add('intro-active');
+      // Reveal the home page even if a later script fails to load.
+      setTimeout(() => document.documentElement.classList.remove('intro-active'), 6500);
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Tajawal:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="space-backdrop" aria-hidden="true"></div>
+  <div class="star-dust" aria-hidden="true"></div>
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Maryam home">
+      <span class="brand-mark" aria-hidden="true">✦</span>
+      <span>MARYAM<span class="brand-dot">.</span></span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#about" data-ar="عني" data-en="About">عني</a>
+      <a href="#work" data-ar="المشاريع" data-en="Projects">المشاريع</a>
+      <a href="#journey" data-ar="الخبرات" data-en="Journey">الخبرات</a>
+      <a href="#resume" data-ar="السيرة" data-en="Resume">السيرة</a>
+      <a class="nav-contact" href="#contact" data-ar="تواصلي معي" data-en="Say hello">تواصلي معي</a>
+    </nav>
+    <button class="language-toggle" type="button" aria-label="Switch language">EN</button>
+  </header>
+
+  <main>
+    <section class="hero section-shell" id="home">
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span class="status-dot"></span><span data-ar="متاحة لفرص مميزة" data-en="Open to meaningful opportunities">متاحة لفرص مميزة</span></p>
+        <p class="hero-kicker" data-ar="أهلًا، أنا" data-en="Hello, I'm">أهلًا، أنا</p>
+        <h1 class="hero-name" data-ar="مريم عادل" data-en="Maryam Adel">مريم عادل</h1>
+        <p class="hero-role" data-ar="مطوّرة برمجيات ويب <span>ومعيدة جامعية</span>" data-en="Web developer <span>&amp; university teaching assistant</span>">مطوّرة برمجيات ويب <span>ومعيدة جامعية</span></p>
+        <p class="hero-summary" data-ar="أحوّل الأفكار إلى تجارب رقمية عملية — من تطبيقات الويب وقواعد البيانات إلى أدوات تساعد الناس في حياتهم اليومية." data-en="I turn ideas into practical digital experiences — from web apps and databases to tools that make everyday life easier.">أحوّل الأفكار إلى تجارب رقمية عملية — من تطبيقات الويب وقواعد البيانات إلى أدوات تساعد الناس في حياتهم اليومية.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#work"><span data-ar="شاهدي أعمالي" data-en="Explore my work">شاهدي أعمالي</span><span aria-hidden="true">↙</span></a>
+          <a class="button button-quiet" href="#resume" data-ar="السيرة الذاتية" data-en="View my CV">السيرة الذاتية</a>
+        </div>
+        <div class="hero-socials" aria-label="Social links">
+          <a href="https://github.com/dev-maryamadel" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+          <a href="mailto:maryamxjobs@gmail.com">Email <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+
+      <div class="portrait-slot"><div class="hero-art formation"><div class="portrait-stage"><canvas width="384" height="768" aria-hidden="true"></canvas><img class="maryam" src="images--maryam.png" alt="مريم بكنزة صفراء وشعر كيرلي"></div><span class="hi">Hi!</span></div></div>
+    </section>
+
+    <section class="section-shell content-section" id="about">
+      <div class="section-heading reveal"><p class="section-index">01 / <span data-ar="نبذة" data-en="About">نبذة</span></p><h2 data-ar="أبني أشياء مفيدة، وأساعد الآخرين على تعلّمها." data-en="I build useful things — and help others learn how.">أبني أشياء مفيدة، وأساعد الآخرين على تعلّمها.</h2></div>
+      <div class="about-grid reveal">
+        <p class="about-copy" data-ar="أنا مريم، مطوّرة ويب ومعيدة جامعية. أعمل بين تطوير البرمجيات والتعليم والعمل الإداري، وأحب بناء حلول واضحة وسهلة الاستخدام. خبرتي تمتد من تطوير الواجهات الخلفية وقواعد البيانات إلى شرح المفاهيم التقنية للطلاب." data-en="I'm Maryam, a web developer and university teaching assistant. I work across software development, teaching, and administration, and enjoy building clear, approachable solutions. My experience spans backend development and databases to making technical ideas easier for students to learn.">أنا مريم، مطوّرة ويب ومعيدة جامعية. أعمل بين تطوير البرمجيات والتعليم والعمل الإداري، وأحب بناء حلول واضحة وسهلة الاستخدام. خبرتي تمتد من تطوير الواجهات الخلفية وقواعد البيانات إلى شرح المفاهيم التقنية للطلاب.</p>
+        </div>
+      <div class="skills-row reveal"><span class="skills-label" data-ar="أعمل باستخدام" data-en="I work with">أعمل باستخدام</span><div class="tech-grid"><div class="tech" style="--accent:#aebeff"><b aria-hidden="true">php</b><span>PHP</span></div><div class="tech" style="--accent:#ff886f"><b aria-hidden="true">La</b><span>Laravel</span></div><div class="tech" style="--accent:#67d9df"><b aria-hidden="true">SQL</b><span>MySQL</span></div><div class="tech" style="--accent:#ffbb73"><b aria-hidden="true">&lt;/&gt;</b><span>HTML &amp; CSS</span></div><div class="tech" style="--accent:#ffe46e"><b aria-hidden="true">JS</b><span>JavaScript</span></div></div></div>
+    </section>
+
+    <section class="section-shell content-section work-section" id="work">
+      <div class="section-heading reveal"><p class="section-index">02 / <span data-ar="أعمالي" data-en="Selected work">أعمالي</span></p><h2 data-ar="مشاريع بدأت بفكرة، وصارت تجربة." data-en="Ideas turned into working experiences.">مشاريع بدأت بفكرة، وصارت تجربة.</h2><p class="section-intro" data-ar="نماذج من مشاريع الويب والتطبيقات التي عملت عليها." data-en="A selection of web and app projects I've worked on.">نماذج من مشاريع الويب والتطبيقات التي عملت عليها.</p></div>
+      <div class="project-grid"><article class="project-card reveal"><div class="inline-exhibit"><div class="deck" tabindex="0" dir="ltr"><div class="deck-track"><button type="button" data-ar-label="لوحة الإحصائيات" data-en-label="Dashboard" data-side="0" tabindex="-1"><img src="images--projects--student-system--dashboard.png" loading="lazy" alt="لوحة الإحصائيات" draggable="false"></button>
+<button type="button" data-ar-label="واجهة الإدارة" data-en-label="Administration" data-side="-1" tabindex="-1"><img src="images--projects--student-system--welcome.png" loading="lazy" alt="واجهة الإدارة" draggable="false"></button>
+<button type="button" data-ar-label="إدارة الرسوم" data-en-label="Tuition payments" data-side="1" tabindex="-1"><img src="images--projects--student-system--tuition-payment.png" loading="lazy" alt="إدارة الرسوم" draggable="false"></button></div></div><div class="gallery-nav"><button type="button" class="previous">→</button><div aria-live="polite"><small class="slide-count" dir="ltr"></small><strong class="slide-caption"></strong></div><button type="button" class="next">←</button></div><div class="thumbnails"><button type="button" aria-label="لوحة الإحصائيات"><img src="images--projects--student-system--dashboard.png" loading="lazy" alt="" draggable="false"></button>
+<button type="button" aria-label="واجهة الإدارة"><img src="images--projects--student-system--welcome.png" loading="lazy" alt="" draggable="false"></button>
+<button type="button" aria-label="إدارة الرسوم"><img src="images--projects--student-system--tuition-payment.png" loading="lazy" alt="" draggable="false"></button></div></div><div class="project-copy"><h3 data-ar="إدارة الطلاب والرسوم" data-en="Student management">إدارة الطلاب والرسوم</h3><p data-ar="نظام يجمع سجلات الطلاب والرسوم في لوحة واحدة." data-en="A dashboard for student records and tuition.">نظام يجمع سجلات الطلاب والرسوم في لوحة واحدة.</p></div></article>
+<article class="project-card reveal"><div class="inline-exhibit"><div class="deck" tabindex="0" dir="ltr"><div class="deck-track"><button type="button" data-ar-label="الشاشة الرئيسية" data-en-label="Home" data-side="0" tabindex="-1"><img src="images--projects--medication-app--home-arabic.jpg" loading="lazy" alt="الشاشة الرئيسية" draggable="false"></button>
+<button type="button" data-ar-label="إضافة تذكير" data-en-label="Add a reminder" data-side="-1" tabindex="-1"><img src="images--projects--medication-app--add-reminder.jpg" loading="lazy" alt="إضافة تذكير" draggable="false"></button>
+<button type="button" data-ar-label="الإعدادات" data-en-label="Settings" data-side="2" tabindex="-1"><img src="images--projects--medication-app--settings.jpg" loading="lazy" alt="الإعدادات" draggable="false"></button>
+<button type="button" data-ar-label="الوضع الفاتح" data-en-label="Light mode" data-side="1" tabindex="-1"><img src="images--projects--medication-app--home-light.jpg" loading="lazy" alt="الوضع الفاتح" draggable="false"></button></div></div><div class="gallery-nav"><button type="button" class="previous">→</button><div aria-live="polite"><small class="slide-count" dir="ltr"></small><strong class="slide-caption"></strong></div><button type="button" class="next">←</button></div><div class="thumbnails"><button type="button" aria-label="الشاشة الرئيسية"><img src="images--projects--medication-app--home-arabic.jpg" loading="lazy" alt="" draggable="false"></button>
+<button type="button" aria-label="إضافة تذكير"><img src="images--projects--medication-app--add-reminder.jpg" loading="lazy" alt="" draggable="false"></button>
+<button type="button" aria-label="الإعدادات"><img src="images--projects--medication-app--settings.jpg" loading="lazy" alt="" draggable="false"></button>
+<button type="button" aria-label="الوضع الفاتح"><img src="images--projects--medication-app--home-light.jpg" loading="lazy" alt="" draggable="false"></button></div></div><div class="project-copy"><h3 data-ar="منظّم مواعيد الأدوية" data-en="Medication planner">منظّم مواعيد الأدوية</h3><p data-ar="تطبيق لمتابعة الأدوية وإضافة تذكيرات بالمواعيد." data-en="A mobile app for medications and appointment reminders.">تطبيق لمتابعة الأدوية وإضافة تذكيرات بالمواعيد.</p></div></article>
+<article class="project-card reveal"><div class="inline-exhibit"><div class="deck" tabindex="0" dir="ltr"><div class="deck-track"><button type="button" data-ar-label="شعار تمكين" data-en-label="Tamkeen identity" data-side="0" tabindex="-1"><img src="images--projects--tamkeen--logo.jpg" loading="lazy" alt="شعار تمكين" draggable="false"></button>
+<button type="button" data-ar-label="مسار طلب من التطبيق إلى قاعدة البيانات" data-en-label="Request lifecycle" data-side="-1" tabindex="-1"><img src="images--projects--tamkeen--backend-architecture.svg" loading="lazy" alt="مسار طلب من التطبيق إلى قاعدة البيانات" draggable="false"></button>
+<button type="button" data-ar-label="مهام طبقة الخادم" data-en-label="Server responsibilities" data-side="1" tabindex="-1"><img src="images--projects--tamkeen--server-layer.svg" loading="lazy" alt="مهام طبقة الخادم" draggable="false"></button></div></div><div class="gallery-nav"><button type="button" class="previous">→</button><div aria-live="polite"><small class="slide-count" dir="ltr"></small><strong class="slide-caption"></strong></div><button type="button" class="next">←</button></div><div class="thumbnails"><button type="button" aria-label="شعار تمكين"><img src="images--projects--tamkeen--logo.jpg" loading="lazy" alt="" draggable="false"></button>
+<button type="button" aria-label="مسار طلب من التطبيق إلى قاعدة البيانات"><img src="images--projects--tamkeen--backend-architecture.svg" loading="lazy" alt="" draggable="false"></button>
+<button type="button" aria-label="مهام طبقة الخادم"><img src="images--projects--tamkeen--server-layer.svg" loading="lazy" alt="" draggable="false"></button></div></div><div class="project-copy"><h3 data-ar="تمكين" data-en="Tamkeen">تمكين</h3><p data-ar="دوري في الفريق كان تطوير الباكند. يوضّح الرسم فكرة انتقال الطلب بين التطبيق والخادم وقاعدة البيانات." data-en="I worked on the backend. The diagram illustrates how a request travels between the app, server and database.">دوري في الفريق كان تطوير الباكند. يوضّح الرسم فكرة انتقال الطلب بين التطبيق والخادم وقاعدة البيانات.</p></div></article>
+<article class="project-card reveal"><div class="inline-exhibit"><div class="deck" tabindex="0" dir="ltr"><div class="deck-track"><button type="button" data-ar-label="توقيت الرياض" data-en-label="Riyadh time" data-side="0" tabindex="-1"><img src="images--projects--world-clock--screen-3.png" loading="lazy" alt="توقيت الرياض" draggable="false"></button>
+<button type="button" data-ar-label="اختيار المدينة" data-en-label="City selection" data-side="-1" tabindex="-1"><img src="images--projects--world-clock--screen-1.png" loading="lazy" alt="اختيار المدينة" draggable="false"></button>
+<button type="button" data-ar-label="اختيار القارة" data-en-label="Continent selection" data-side="2" tabindex="-1"><img src="images--projects--world-clock--screen-2.png" loading="lazy" alt="اختيار القارة" draggable="false"></button>
+<button type="button" data-ar-label="توقيت طوكيو" data-en-label="Tokyo time" data-side="1" tabindex="-1"><img src="images--projects--world-clock--screen-4.png" loading="lazy" alt="توقيت طوكيو" draggable="false"></button></div></div><div class="gallery-nav"><button type="button" class="previous">→</button><div aria-live="polite"><small class="slide-count" dir="ltr"></small><strong class="slide-caption"></strong></div><button type="button" class="next">←</button></div><div class="thumbnails"><button type="button" aria-label="توقيت الرياض"><img src="images--projects--world-clock--screen-3.png" loading="lazy" alt="" draggable="false"></button>
+<button type="button" aria-label="اختيار المدينة"><img src="images--projects--world-clock--screen-1.png" loading="lazy" alt="" draggable="false"></button>
+<button type="button" aria-label="اختيار القارة"><img src="images--projects--world-clock--screen-2.png" loading="lazy" alt="" draggable="false"></button>
+<button type="button" aria-label="توقيت طوكيو"><img src="images--projects--world-clock--screen-4.png" loading="lazy" alt="" draggable="false"></button></div></div><div class="project-copy"><h3 data-ar="الوقت حول العالم" data-en="World clock">الوقت حول العالم</h3><p data-ar="واجهة تعرض الوقت حسب المنطقة الزمنية المختارة." data-en="Explore local time across time zones.">واجهة تعرض الوقت حسب المنطقة الزمنية المختارة.</p></div></article>
+<article class="project-card reveal"><div class="inline-exhibit"><div class="deck" tabindex="0" dir="ltr"><div class="deck-track"><button type="button" data-ar-label="الصفحة الرئيسية" data-en-label="Home page" data-side="0" tabindex="-1"><img src="images--projects--blog--screen-1.png" loading="lazy" alt="الصفحة الرئيسية" draggable="false"></button>
+<button type="button" data-ar-label="قائمة التدوينات" data-en-label="Post list" data-side="-1" tabindex="-1"><img src="images--projects--blog--screen-2.png" loading="lazy" alt="قائمة التدوينات" draggable="false"></button>
+<button type="button" data-ar-label="تعليقات القرّاء" data-en-label="Reader comments" data-side="1" tabindex="-1"><img src="images--projects--blog--screen-3.png" loading="lazy" alt="تعليقات القرّاء" draggable="false"></button></div></div><div class="gallery-nav"><button type="button" class="previous">→</button><div aria-live="polite"><small class="slide-count" dir="ltr"></small><strong class="slide-caption"></strong></div><button type="button" class="next">←</button></div><div class="thumbnails"><button type="button" aria-label="الصفحة الرئيسية"><img src="images--projects--blog--screen-1.png" loading="lazy" alt="" draggable="false"></button>
+<button type="button" aria-label="قائمة التدوينات"><img src="images--projects--blog--screen-2.png" loading="lazy" alt="" draggable="false"></button>
+<button type="button" aria-label="تعليقات القرّاء"><img src="images--projects--blog--screen-3.png" loading="lazy" alt="" draggable="false"></button></div></div><div class="project-copy"><h3 data-ar="المدونة" data-en="Blog">المدونة</h3><p data-ar="شاركت في تطوير الباكند للمدونة. تعرض الصور صفحات التدوينات والتعليقات." data-en="I worked on the backend of this blog. The screenshots show its posts and comments.">شاركت في تطوير الباكند للمدونة. تعرض الصور صفحات التدوينات والتعليقات.</p></div></article>
+<article class="project-card reveal"><div class="inline-exhibit"><div class="deck" tabindex="0" dir="ltr"><div class="deck-track"><button type="button" data-ar-label="المقدمة على الكمبيوتر" data-en-label="Desktop home" data-side="0" tabindex="-1"><img src="images--projects--portfolio--desktop.webp" loading="lazy" alt="المقدمة على الكمبيوتر" draggable="false"></button>
+<button type="button" data-ar-label="الرئيسية على الجوال" data-en-label="Mobile home" data-side="-1" tabindex="-1"><img src="images--projects--portfolio--mobile.webp" loading="lazy" alt="الرئيسية على الجوال" draggable="false"></button>
+<button type="button" data-ar-label="داخل معرض المشروع" data-en-label="Inside the project gallery" data-side="2" tabindex="-1"><img src="images--projects--portfolio--gallery.webp" loading="lazy" alt="داخل معرض المشروع" draggable="false"></button>
+<button type="button" data-ar-label="مشاهدة السيرة الذاتية" data-en-label="CV options" data-side="1" tabindex="-1"><img src="images--projects--portfolio--resume.webp" loading="lazy" alt="مشاهدة السيرة الذاتية" draggable="false"></button></div></div><div class="gallery-nav"><button type="button" class="previous">→</button><div aria-live="polite"><small class="slide-count" dir="ltr"></small><strong class="slide-caption"></strong></div><button type="button" class="next">←</button></div><div class="thumbnails"><button type="button" aria-label="المقدمة على الكمبيوتر"><img src="images--projects--portfolio--desktop.webp" loading="lazy" alt="" draggable="false"></button>
+<button type="button" aria-label="الرئيسية على الجوال"><img src="images--projects--portfolio--mobile.webp" loading="lazy" alt="" draggable="false"></button>
+<button type="button" aria-label="داخل معرض المشروع"><img src="images--projects--portfolio--gallery.webp" loading="lazy" alt="" draggable="false"></button>
+<button type="button" aria-label="مشاهدة السيرة الذاتية"><img src="images--projects--portfolio--resume.webp" loading="lazy" alt="" draggable="false"></button></div></div><div class="project-copy"><h3 data-ar="موقعي الشخصي" data-en="Personal portfolio">موقعي الشخصي</h3><p data-ar="صممت هذا الموقع ليجمع أعمالي وخبرتي وسيرتي بالعربية والإنجليزية." data-en="A bilingual home for my projects, experience and CV.">صممت هذا الموقع ليجمع أعمالي وخبرتي وسيرتي بالعربية والإنجليزية.</p></div></article></div></section>
+
+    <section class="section-shell content-section journey-section" id="journey">
+      <div class="section-heading reveal"><p class="section-index">03 / <span data-ar="الخبرات" data-en="Experience">الخبرات</span></p><h2 data-ar="خبرة تجمع بين البرمجة والتعليم الجامعي." data-en="A path across software development and university teaching.">خبرة تجمع بين البرمجة والتعليم الجامعي.</h2></div>
+      <div class="timeline">
+        <article class="timeline-item reveal"><span class="timeline-date">2023 — الآن</span><div><h3 data-ar="معيدة جامعية — جامعة سيئون" data-en="Teaching Assistant — Seiyun University">معيدة جامعية — جامعة سيئون</h3><p data-ar="تدريس مقررات علوم الحاسب، ودعم الطلاب، وتصميم مواد تعليمية عملية." data-en="Teaching computer science courses, supporting students, and creating practical learning materials.">تدريس مقررات علوم الحاسب، ودعم الطلاب، وتصميم مواد تعليمية عملية.</p></div><span class="timeline-dot"></span></article>
+        
+        <article class="timeline-item reveal"><span class="timeline-date">2019 — 2023</span><div><h3 data-ar="بكالوريوس علوم الحاسب — جامعة سيئون" data-en="BSc Computer Science — Seiyun University">بكالوريوس علوم الحاسب — جامعة سيئون</h3><p data-ar="كلية الحاسبات، سيئون." data-en="Faculty of Computing, Seiyun.">كلية الحاسبات، سيئون.</p></div><span class="timeline-dot"></span></article>
+      </div>
+    </section>
+
+    <section class="section-shell content-section resume-section" id="resume">
+      <div class="resume-card reveal"><div class="resume-copy"><p class="section-index">04 / <span data-ar="السيرة الذاتية" data-en="Curriculum vitae">السيرة الذاتية</span></p><h2 data-ar="التفاصيل الكاملة، بلغتك." data-en="The full story, in your language.">التفاصيل الكاملة، بلغتك.</h2><p data-ar="اختاري النسخة العربية أو الإنجليزية، ثم شاهديها هنا أو حمّلي ملف PDF." data-en="Choose Arabic or English, then view the CV here or download the PDF.">اختاري النسخة العربية أو الإنجليزية، ثم شاهديها هنا أو حمّلي ملف PDF.</p></div><div class="cv-options"><div class="cv-option"><div><strong>العربية</strong><span>PDF · 4 صفحات</span></div><div class="cv-actions"><button type="button" class="text-action" data-cv-view="documents--maryam-cv-ar.pdf" data-cv-title="السيرة الذاتية — العربية" data-title-en="CV — Arabic" data-title-ar="السيرة الذاتية — العربية" data-ar="مشاهدة" data-en="View">مشاهدة</button><a class="text-action" href="documents--maryam-cv-ar.pdf" download="Maryam-CV-Arabic.pdf" data-ar="تنزيل ↓" data-en="Download ↓">تنزيل ↓</a></div></div><div class="cv-option"><div><strong>English</strong><span>PDF · 4 pages</span></div><div class="cv-actions"><button type="button" class="text-action" data-cv-view="documents--maryam-cv-en.pdf" data-title-en="CV — English" data-title-ar="السيرة الذاتية — الإنجليزية" data-ar="مشاهدة" data-en="View">مشاهدة</button><a class="text-action" href="documents--maryam-cv-en.pdf" download="Maryam-CV-English.pdf" data-ar="تنزيل ↓" data-en="Download ↓">تنزيل ↓</a></div></div></div></div>
+    </section>
+
+    <section class="section-shell contact-section" id="contact">
+      <div class="contact-glow" aria-hidden="true"></div>
+      <p class="section-index reveal">05 / <span data-ar="تواصل" data-en="Contact">تواصل</span></p>
+      <h2 class="reveal" data-ar="عندك فكرة؟<br>خلّينا نبدأ منها." data-en="Have an idea?<br>Let's start there.">عندك فكرة؟<br>خلّينا نبدأ منها.</h2>
+      <a class="contact-link reveal" href="mailto:maryamxjobs@gmail.com">maryamxjobs@gmail.com <span aria-hidden="true">↗</span></a>
+      <div class="contact-socials reveal"><a href="https://github.com/dev-maryamadel" target="_blank" rel="noreferrer">GitHub ↗</a></div>
+      <footer><span>© 2026 Maryam Adel</span><a href="#home" data-ar="العودة للأعلى ↑" data-en="Back to top ↑">العودة للأعلى ↑</a></footer>
+    </section>
+  </main>
+
+  <dialog class="cv-dialog" aria-labelledby="cv-dialog-title">
+    <div class="dialog-bar"><h2 id="cv-dialog-title">السيرة الذاتية</h2><a class="text-action viewer-fallback" id="cv-open-full" href="#" target="_blank" rel="noreferrer" data-ar="فتح في صفحة كاملة ↗" data-en="Open full page ↗">فتح في صفحة كاملة ↗</a><button class="dialog-close" type="button" aria-label="Close CV viewer">×</button></div>
+    <iframe title="CV document viewer" src="about:blank"></iframe>
+  </dialog>
+  
+<script src="portrait-points.js"></script>
+<script src="scripts.js"></script>
+</body>
+</html>
