@@ -15,10 +15,8 @@ function setLanguage(language) {
     if (value.includes('<')) element.innerHTML = value;
     else element.textContent = value;
   });
-  document.title = isEnglish ? 'Maryam Adel — Web Developer' : 'مريم عادل — مطورة ويب';
-  document.querySelector('meta[name="description"]').content = isEnglish
-    ? 'Maryam Adel Huwaysan — web developer and university teaching assistant. Explore projects, experience, and CV.'
-    : 'مريم عادل حويسان — مطورة ويب ومعيدة جامعية. استكشف المشاريع والخبرات والسيرة الذاتية.';
+  document.title = isEnglish ? 'Maryam Adel - Passionate web developer. Explore my projects and experience.' : document.querySelector('meta[property="og:title"]').content;
+  document.querySelector('meta[name="description"]').content = document.title;
   try { localStorage.setItem('maryam-portfolio-language', language); } catch (_) {}
 }
 
@@ -133,8 +131,49 @@ document.querySelectorAll('.inline-exhibit').forEach(gallery => {
   const deck = gallery.querySelector('.deck');
   const frames = [...deck.querySelectorAll('.deck-track button')];
   const thumbnails = [...gallery.querySelectorAll('.thumbnails button')];
-  const previous = gallery.querySelector('.previous');
-  const next = gallery.querySelector('.next');
+  const toggle = document.createElement('button');
+  toggle.type = 'button';
+  toggle.className = 'gallery-toggle';
+  gallery.append(toggle);
+  let paused = motionPreference.matches;
+  let visible = false;
+  let timer;
+  let explicitlyPlaying = false;
+  function schedule() {
+    clearInterval(timer);
+    const interacting = gallery.matches(':focus-within') || (matchMedia('(hover: hover)').matches && gallery.matches(':hover'));
+    if (visible && !paused && !document.hidden && (explicitlyPlaying || !interacting)) {
+      timer = setInterval(() => show(current + 1), 6500);
+    }
+  }
+  function updateToggle() {
+    toggle.textContent = paused ? (isEnglish() ? 'Play slideshow' : 'تشغيل العرض') : (isEnglish() ? 'Pause slideshow' : 'إيقاف العرض');
+  }
+  toggle.onclick = () => {
+    paused = !paused;
+    explicitlyPlaying = !paused;
+    updateToggle();
+    schedule();
+  };
+  new IntersectionObserver(([entry]) => {
+    visible = entry.isIntersecting;
+    schedule();
+  }, {threshold: 0.35}).observe(gallery);
+  function pauseForInput(event) {
+    if (event.target !== toggle) explicitlyPlaying = false;
+    schedule();
+  }
+  gallery.addEventListener('pointerdown', pauseForInput);
+  gallery.addEventListener('mouseenter', pauseForInput);
+  gallery.addEventListener('mouseleave', schedule);
+  gallery.addEventListener('focusin', pauseForInput);
+  gallery.addEventListener('focusout', () => setTimeout(schedule, 0));
+  document.addEventListener('visibilitychange', schedule);
+  motionPreference.addEventListener('change', () => {
+    paused = motionPreference.matches;
+    updateToggle();
+    schedule();
+  });
   let current = 0;
   const isEnglish = () => document.documentElement.lang === 'en';
   const logicalDirection = direction => isEnglish() ? direction : -direction;
@@ -143,10 +182,7 @@ document.querySelectorAll('.inline-exhibit').forEach(gallery => {
     const labelKey = isEnglish() ? 'enLabel' : 'arLabel';
     gallery.querySelector('.slide-caption').textContent = frames[current].dataset[labelKey];
     gallery.querySelector('.slide-count').textContent = (current + 1) + ' / ' + frames.length;
-    previous.textContent = isEnglish() ? '←' : '→';
-    next.textContent = isEnglish() ? '→' : '←';
-    previous.setAttribute('aria-label', isEnglish() ? 'Previous image' : 'الصورة السابقة');
-    next.setAttribute('aria-label', isEnglish() ? 'Next image' : 'الصورة التالية');
+    updateToggle();
     frames.forEach((frame, i) => {
       const offset = (i - current + frames.length) % frames.length;
       const side = [0,1].includes(offset) ? offset : offset === frames.length - 1 ? -1 : 2;
@@ -157,8 +193,6 @@ document.querySelectorAll('.inline-exhibit').forEach(gallery => {
       thumbnails[i].setAttribute('aria-pressed', String(i === current));
     });
   }
-  previous.onclick = () => show(current-1);
-  next.onclick = () => show(current+1);
   frames.forEach((frame,i) => {frame.onclick = thumbnails[i].onclick = () => show(i);});
   gallery.onkeydown = event => {
     if (event.key !== 'ArrowRight' && event.key !== 'ArrowLeft') return;
